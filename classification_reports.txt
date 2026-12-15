@@ -1,0 +1,57 @@
+===== Multinomial Naive Bayes =====
+              precision    recall  f1-score   support
+
+     ACCOUNT     0.9909    1.0000    0.9954      1088
+      CANCEL     1.0000    1.0000    1.0000       190
+     CONTACT     1.0000    0.9975    0.9987       400
+    DELIVERY     0.9790    0.9849    0.9820       332
+    FEEDBACK     0.9975    1.0000    0.9987       399
+     INVOICE     1.0000    0.9836    0.9917       366
+       ORDER     0.9921    0.9953    0.9937       634
+     PAYMENT     1.0000    0.9950    0.9975       400
+      REFUND     0.9981    0.9905    0.9943       524
+    SHIPPING     1.0000    0.9949    0.9975       394
+SUBSCRIPTION     1.0000    1.0000    1.0000       200
+
+    accuracy                         0.9951      4927
+   macro avg     0.9961    0.9947    0.9954      4927
+weighted avg     0.9952    0.9951    0.9951      4927
+
+===== Logistic Regression =====
+              precision    recall  f1-score   support
+
+     ACCOUNT     0.9882    1.0000    0.9941      1088
+      CANCEL     1.0000    1.0000    1.0000       190
+     CONTACT     1.0000    0.9975    0.9987       400
+    DELIVERY     0.9851    0.9940    0.9895       332
+    FEEDBACK     1.0000    0.9975    0.9987       399
+     INVOICE     0.9972    0.9863    0.9918       366
+       ORDER     0.9921    0.9953    0.9937       634
+     PAYMENT     1.0000    0.9800    0.9899       400
+      REFUND     0.9981    0.9943    0.9962       524
+    SHIPPING     0.9975    0.9975    0.9975       394
+SUBSCRIPTION     1.0000    0.9900    0.9950       200
+
+    accuracy                         0.9947      4927
+   macro avg     0.9962    0.9938    0.9950      4927
+weighted avg     0.9948    0.9947    0.9947      4927
+
+===== Linear SVM =====
+              precision    recall  f1-score   support
+
+     ACCOUNT     0.9891    1.0000    0.9945      1088
+      CANCEL     1.0000    1.0000    1.0000       190
+     CONTACT     1.0000    0.9975    0.9987       400
+    DELIVERY     0.9910    0.9940    0.9925       332
+    FEEDBACK     1.0000    0.9975    0.9987       399
+     INVOICE     0.9972    0.9863    0.9918       366
+       ORDER     0.9922    0.9984    0.9953       634
+     PAYMENT     1.0000    0.9825    0.9912       400
+      REFUND     1.0000    0.9962    0.9981       524
+    SHIPPING     0.9975    0.9975    0.9975       394
+SUBSCRIPTION     1.0000    0.9900    0.9950       200
+
+    accuracy                         0.9955      4927
+   macro avg     0.9970    0.9945    0.9957      4927
+weighted avg     0.9956    0.9955    0.9955      4927
+

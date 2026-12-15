@@ -1,0 +1,8 @@
+# Only what the deployed app needs (training libs like matplotlib/seaborn removed).
+# scikit-learn must match the version the .pkl files were trained with.
+scikit-learn==1.9.1
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.26
+nltk>=3.8
+joblib>=1.3
